@@ -5,7 +5,7 @@
 
 Name:       %{?scl_prefix}nodejs-oauth-sign
 Version:    0.8.1
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:    OAuth1 signing for Node.js
 # Apache 2.0 License added upstream, will appear in next release
 # https://github.com/mikeal/oauth-sign/blob/master/LICENSE
@@ -51,6 +51,9 @@ cp -pr index.js package.json %{buildroot}%{nodejs_sitelib}/oauth-sign
 %doc README.md LICENSE
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.8.1-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Wed Sep 07 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.8.1-1
 - Updated with script
 
